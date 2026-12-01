@@ -58,9 +58,17 @@ Settings → Apps & Connectors → **Create** (Developer mode) → paste `https:
 
 ### Gemini CLI
 
+Install the extension (this repo is a Gemini CLI extension):
+
+```bash
+gemini extensions install https://github.com/docnexusai/docnexus-mcp-server
+gemini   # then: /mcp auth docnexus
+```
+
+Or add the server directly:
+
 ```bash
 gemini mcp add -t http docnexus https://mcp.docnexus.ai/mcp
-gemini   # then: /mcp auth docnexus
 ```
 
 ### Any other MCP client
