@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "docnexus",
+  "displayName": "DocNexus",
+  "description": "US provider, KOL, executive and organization search over de-identified claims data, with your DocNexus account.",
+  "version": "1.1.0",
+  "author": {
+    "name": "DocNexus",
+    "url": "https://docnexus.ai"
+  },
+  "homepage": "https://mcp.docnexus.ai",
+  "repository": "https://github.com/docnexusai/docnexus-mcp-server",
+  "keywords": [
+    "healthcare",
+    "providers",
+    "claims",
+    "kol",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}
