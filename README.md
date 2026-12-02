@@ -71,6 +71,14 @@ Or add the server directly:
 gemini mcp add -t http docnexus https://mcp.docnexus.ai/mcp
 ```
 
+### Antigravity
+
+```bash
+agy plugin install https://github.com/docnexusai/docnexus-mcp-server
+```
+
+Then open `/plugin`, expand **docnexus** under Installed, and choose **Sign in**.
+
 ### Any other MCP client
 
 Point it at `https://mcp.docnexus.ai/mcp` with Streamable HTTP transport and OAuth. The server supports dynamic client registration, so no client ID is needed.
